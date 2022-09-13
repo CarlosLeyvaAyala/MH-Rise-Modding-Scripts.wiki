@@ -4,3 +4,8 @@
 
 - Detailed help
   - [Folder structure](folder-structure)
+  - [Config.ini](config-ini)
+    - Variables
+      - [modInternalPath](modInternalPath)
+      - optionsPrefix
+      - extensions
