@@ -1,3 +1,3 @@
-# [Armor Packer](Armor-Packer.md)
+# [Armor Packer](Armor-Packer)
 
-- [Quick guide](Quick-guide.md)
+- [Quick guide](Quick-guide)
