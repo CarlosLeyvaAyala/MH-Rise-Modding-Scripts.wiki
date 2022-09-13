@@ -5,7 +5,7 @@ The folder to be compressed can have whatever structure you want; it doesn't car
 1. It **MUST** have a `config.ini` file.
 2. Each subfolder that will be distributed as an armor option must contain the `modinfo.ini` file that Fluffy uses to recognize a folder as an option.
 
-![](../img/config_folder.png)
+![Folder structure](img/config_folder.png)
 
 The image shows a functional mod that was actually packed using this program.
 
