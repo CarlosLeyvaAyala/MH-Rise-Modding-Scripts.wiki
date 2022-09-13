@@ -2,5 +2,5 @@
 
 - [Quick guide](armor-packer/Quick-guide)
 
-- Detailed help
+<!-- - Detailed help -->
   <!-- - [Folder structure](armor-packer/folder-structure) -->
