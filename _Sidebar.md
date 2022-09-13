@@ -15,6 +15,6 @@
   - Drag and drop
   - [Batch file](Batch-file)
     - [Creating](Batch-file-creation)
-    - Setup
+    - [Setup](Batch-file-setup)
     - Run
   - The output
