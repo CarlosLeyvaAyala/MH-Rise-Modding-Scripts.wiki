@@ -1,6 +1,6 @@
-## [Armor Packer](armor-packer/Armor-Packer)
+## [Armor Packer](Armor-Packer)
 
-- [Quick guide](armor-packer/Quick-guide)
+- [Quick guide](Quick-guide)
 
-<!-- - Detailed help -->
-  <!-- - [Folder structure](armor-packer/folder-structure) -->
+- Detailed help
+  - [Folder structure](folder-structure)
