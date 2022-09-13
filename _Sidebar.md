@@ -1,3 +1,3 @@
-## [Armor Packer](Armor-armor-packer/Armor-Packer)
+## [Armor Packer](armor-packer/Armor-Packer)
 
-- [Quick guide](Armor-armor-packer/Quick-guide)
+- [Quick guide](armor-packer/Quick-guide)
