@@ -13,11 +13,11 @@ Yeah... the question I always get when I release my personal tools to others.
 By letting a program do it I (and you, if you use this) get these benefits:
 
 - Faster packaging by just double clicking some batch file.
-- Reduced chance for errors when packaging my files.
+- Reduced chance for errors when packaging my files.\
   To this date no one has complained I misplaced option files in my mods.
 - I can concentrate on what I really care about: making mods. Distributing them is boring and I don't want to spend too much time dealing with all logistics related to that.
 
-td;dr: **make the computers work on the boring, repetitive and error prone tasks; [that's what they were invented for][tide machine]**.
+tl;dr: **make the computers work on the boring, repetitive and error prone tasks; [that's what they were invented for][tide machine]**.
 
 [7-zip]: https://www.7-zip.org/
 [tide machine]: https://en.wikipedia.org/wiki/Tide-predicting_machine

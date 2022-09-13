@@ -14,3 +14,7 @@
 - Using the app
   - Drag and drop
   - Batch file
+    - Creating
+    - Setup
+    - Run
+  - The output
