@@ -1,5 +1,3 @@
-# Config.ini
-
 ![](img/config_ini_sample.png)
 
 This file contains data this program needs to function.
