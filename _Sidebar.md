@@ -1,10 +1,14 @@
 ## [Armor Packer](Armor-Packer)
 
 - [Quick guide](Quick-guide)
-- Detailed help
+- [Configuration](Configuration)
   - [Folder structure](Folder-structure)
   - [Config.ini](Config.ini)
     - Variables
       - [modInternalPath](modInternalPath)
       - [optionsPrefix](optionsPrefix)
       - [extensions](extensions)
+  - modinfo.ini
+- Using the app
+  - Drag and drop
+  - Batch file
