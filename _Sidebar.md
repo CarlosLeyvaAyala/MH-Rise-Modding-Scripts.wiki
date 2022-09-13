@@ -3,4 +3,4 @@
 - [Quick guide](armor-packer/Quick-guide)
 
 - Detailed help
-  - [Folder structure](armor-packer/folder-structure)
+  <!-- - [Folder structure](armor-packer/folder-structure) -->
