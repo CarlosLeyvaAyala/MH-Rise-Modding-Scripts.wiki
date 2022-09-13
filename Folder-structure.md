@@ -7,4 +7,4 @@ The folder to be compressed can have whatever structure you want; it doesn't car
 
 The image shows a functional mod that was actually packed using this program.
 
-Notice how it has many folders and files that were never meant o be distributed.
+Notice how it has many folders and files that were never meant to be distributed.

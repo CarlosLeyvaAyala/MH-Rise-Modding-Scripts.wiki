@@ -63,7 +63,7 @@ Notice how this normalization procedure applies to the value of `optionsPrefix` 
 
 ## Naming suggestions
 
-Since there are thousands of potential mods out there with names waiting to collide with yours, it's a good idea to follow some guidelines to greatly lower the chance of name collisions.
+Since there are thousands of mods out there with names waiting to collide with yours, it's a good idea to follow some guidelines to greatly lower the chance of name collisions.
 
 - Use relatively long names (many words) for your prefixes.\
   Probability says: for each word you add, you greatly lower the chance that other person will use exactly the same words as you in the exact same order.
