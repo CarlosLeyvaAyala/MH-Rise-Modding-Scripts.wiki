@@ -25,7 +25,7 @@ Having a command line parameter ending with the `\` character will make the prog
 
 So, if the first argument for the program (the folder to be packed) expands to a folder name that ends with `\`, you will get a weird non-descriptive error.
 
-For example, this will surely throw an error when calling `ArmorPacker.exe`:
+For example, this will surely throw an error when calling ArmorPacker.exe:
 
 ```bat
 ArmorPacker "C:\some dirs\dir to pack\" "my mod name"

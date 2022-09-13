@@ -1,5 +1,7 @@
 Running a batch file for packing your mod is the easiest and fastest method to use. It's highly recommended.
 
+This batch ifle should call ArmorPacker.exe with the command line arguments it needs to work.
+
 Even though it's the easiest method, some setup is required before you can use it.
 
 The basic gist is:
