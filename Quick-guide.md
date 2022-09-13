@@ -4,9 +4,7 @@ Extract Armor Packer wherever you want, then double click ArmorPacker.exe.
 
 You will be quickly greeted by this error message:
 
-![Error](Help/Img/error.png)
-![oeuoeu](https://github.com/CarlosLeyvaAyala/MH-Rise-Modding-Scripts/blob/main/ArmorPacker/Help/Img/error.png)
-![](https://github.com/CarlosLeyvaAyala/MH-Rise-Modding-Scripts/blob/main/ArmorPacker/Help/Img/error.png)
+![Error](img/error.png)
 
 Do as the program says.
 

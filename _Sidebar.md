@@ -1,1 +1,3 @@
-# [Armor Packer](https://github.com/CarlosLeyvaAyala/MH-Rise-Modding-Scripts/wiki/Armor-Packer)
+# [Armor Packer](Armor-Packer.md)
+
+- [Quick guide](Quick-guide.md)
