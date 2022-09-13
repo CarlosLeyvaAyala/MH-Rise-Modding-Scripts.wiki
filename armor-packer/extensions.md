@@ -1,5 +1,3 @@
-# extensions
-
 **_OPTIONAL_**
 
 Any file with any of these extensions will be added to your packed file, otherwise they are ignored.

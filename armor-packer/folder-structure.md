@@ -1,5 +1,3 @@
-# Folder structure
-
 The folder to be compressed can have whatever structure you want; it doesn't care that much how many subfolders, non distributable files, whatever, you have in your folder... as long as it fits two conditions.
 
 1. It **MUST** have a `config.ini` file.

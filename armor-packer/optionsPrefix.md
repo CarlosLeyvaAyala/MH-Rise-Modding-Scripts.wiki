@@ -1,5 +1,3 @@
-# optionsPrefix
-
 **_REQUIRED_**
 
 For each armor option, this prefix will be prepended to the folder name for that option.

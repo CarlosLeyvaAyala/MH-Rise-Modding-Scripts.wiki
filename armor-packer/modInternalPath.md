@@ -1,5 +1,3 @@
-# modInternalPath
-
 **_REQUIRED_**
 
 This is the path where your files will be actually installed by Fluffy.

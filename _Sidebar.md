@@ -2,8 +2,8 @@
 
 - [Quick guide](Quick-guide)
 - Detailed help
-  - [Folder structure](folder-structure)
-  - [Config.ini](config-ini)
+  - [Folder structure](Folder-structure)
+  - [Config.ini](Config.ini)
     - Variables
       - [modInternalPath](modInternalPath)
       - [optionsPrefix](optionsPrefix)
