@@ -9,4 +9,4 @@ Do as the program says.
 You have two options:
 
 1. Drag and drop the folder containing all your mod files.
-2. Call the program from the command line by suppling both the directory you want to compress and the name of the compressed file that will be generated.
+2. [Call the program from the command line](Batch-file) by suppling both the directory you want to compress and the name of the compressed file that will be generated.
