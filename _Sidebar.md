@@ -13,8 +13,8 @@
   - modinfo.ini
 - Using the app
   - Drag and drop
-  - Batch file
-    - Creating
+  - [Batch file](Batch-file)
+    - [Creating](Batch-file-creation)
     - Setup
     - Run
   - The output
